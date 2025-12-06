@@ -1,0 +1,238 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #333;
+            padding: 10px 0;
+            text-align: center;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            background-color: #005f73;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ffffff;
+            margin: 0 15px;
+            padding: 10px 20px;
+            display: inline-block;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #0a9396;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #005f73;
+            font-size: 26px;
+            padding: 10px 0;
+        }  
+
+        h2 {
+            background-color: #005f73;
+            color: #ffffff;
+            padding: 5px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="password"], 
+        textarea, 
+        select, 
+        input[type="file"], 
+        input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        .checkbox-group {
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background: #0a9396;
+            color: #ffffff;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005f73;
+        }
+
+        footer {
+            background-color: #005f73;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ONLINE BOOK STORE</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="bookscatalog.html">Books Catalog</a>
+        <a href="bookstore.html">Book Store</a>
+        <a href="detailsform.html">Registration Form</a>
+        <a href="signuporlogin.html">Sign Up/Login</a>
+        <a href="contactus.html">Contact Us</a>
+    </nav>
+
+    <div class="container">
+        <h2>Registration Form</h2> 
+        <form action="Register" method="post" class="styled-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password:</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <label for="male">Male</label>
+                <input type="radio" id="male" name="gender" value="male">
+                
+                <label for="female">Female</label>
+                <input type="radio" id="female" name="gender" value="female">
+                
+                <label for="other">Other</label>
+                <input type="radio" id="other" name="gender" value="other">
+            </div>
+
+            <div class="form-group">
+                <label>User Type:</label>
+                <label for="student">Student</label>
+                <input type="radio" id="student" name="type" value="student">
+                
+                <label for="random">Random People</label>
+                <input type="radio" id="random" name="type" value="random">
+            </div>
+
+            <div class="form-group">
+                <label>Books You Want:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="sem1" name="books[]" value="sem1">
+                    <label for="sem1">Sem 1</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="sem2" name="books[]" value="sem2">
+                    <label for="sem2">Sem 2</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="sem3" name="books[]" value="sem3">
+                    <label for="sem3">Sem 3</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="sem4" name="books[]" value="sem4">
+                    <label for="sem4">Sem 4</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="college">College:</label>
+                <select id="college" name="college" required>
+                    <option value="">--- Select ---</option>
+                    <option value="scet">SCET</option>
+                    <option value="siet">SIET</option>
+                    <option value="srkr">SRKR</option>
+                    <option value="bvrice">BVRICE</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="file">Upload a File:</label>
+                <input type="file" id="file" name="file">
+            </div>
+
+            <div class="form-group">
+                <label for="birthdate">Birthdate:</label>
+                <input type="date" id="birthdate" name="birthdate">
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Register">
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        *****| NAME: S.JAHNAVI DURGA | REGD NO: 23A21F00H4|*****
+    </footer>
+</body>
+</html>

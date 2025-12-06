@@ -1,0 +1,70 @@
+<!DOCTYPE html> 
+<html>
+<head>
+  <title>Order Confirmation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5; /* Light gray background */
+      margin: 0;
+      padding: 0;
+    }
+
+    .confirmation-container {
+      max-width: 500px;
+      margin: 100px auto;
+      padding: 25px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background-color: #ffffff; /* White background for the container */
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    }
+
+    h1 {
+      color: #28a745; /* Green color for the heading */
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 16px;
+      color: #333; /* Darker text for better readability */
+    }
+
+    .btn-home {
+      background-color: #28a745; /* Green background */
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-home:hover {
+      background-color: #218838; /* Darker green on hover */
+    }
+
+    .btn-home:focus {
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="confirmation-container">
+    <h1>Order Confirmation</h1>
+    <p>Thank you for your order!</p>
+    <p>Your order has been successfully placed and will be processed shortly.</p>
+    <p>Order Number: <strong>#12345</strong></p>
+    <p>Total Amount: <strong>***/-</strong></p>
+    <center><button class="btn-home" onclick="redirectToAnotherPage()">Back to Home</button></center>
+      <script>
+        function redirectToAnotherPage() {
+          window.location.href="index.html";
+        }
+      </script>
+  </div>
+</body>
+</html>
